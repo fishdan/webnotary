@@ -221,3 +221,8 @@
 - Archive upserts by situation signature (dedupe). Lookup Lambda updated via Albert `update-function-code`.
 - SpecKit: `specs/0/0.012-path-mismatch-severity/`
 - Branch: `0.012-path-mismatch-severity`
+
+## 2026-12-03 Update – Machine check-in hook step
+
+- Added the repo-local MACHINE CHECK-IN HOOK section to `start.ai` (in Session Startup Sequence, before the numbered steps) and copied `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` from `fishdan/fishdan-terraform` main.
+- Spec `0.013-machine-checkin-hook`. No extension, API, Terraform, or secrets change.
